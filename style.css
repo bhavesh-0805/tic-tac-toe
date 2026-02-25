@@ -1,0 +1,108 @@
+/* Page base */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  background: linear-gradient(135deg, #1f4037, #99f2c8);
+  min-height: 100vh;
+}
+
+/* Main container */
+.container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* Heading */
+h2 {
+  text-align: center;
+  font-size: 36px;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Game board */
+.game {
+  width: 320px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+/* Tic Tac Toe boxes */
+.box {
+  height: 100px;
+  width: 100px;
+  background-color: #4fb3a2;
+  border-radius: 18px;
+  font-size: 48px;
+  font-weight: bold;
+  border: none;
+  color: #ffffff;
+  cursor: pointer;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+  transition: transform 0.15s ease, background-color 0.2s ease;
+}
+
+.box:hover {
+  background-color: #3a8f82;
+  transform: scale(1.05);
+}
+
+.box:active {
+  transform: scale(0.97);
+}
+
+/* Message area */
+.msg-container {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+#msg {
+  font-size: 32px;
+  font-weight: 600;
+  color: #333;
+}
+
+/* Buttons section */
+.button {
+  margin-top: 30px;
+  text-align: center;
+}
+
+/* Buttons */
+#button,
+#new-game {
+  padding: 10px 20px;
+  margin: 0 10px;
+  font-size: 16px;
+  background-color: #4fb3a2;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+#button:hover,
+#new-game:hover {
+  background-color: #3a8f82;
+  transform: translateY(-2px);
+}
+
+#button:active,
+#new-game:active {
+  transform: translateY(0);
+}
+
+/* Utility */
+.hide {
+  display: none;
+}
